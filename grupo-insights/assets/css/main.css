@@ -31,6 +31,12 @@
   --color-accent: #2c2c2a;
   --color-focus: var(--color-ink);
 
+  /* Constantes de marca: NÃO invertem no modo escuro (diferente de --color-ink,
+     que é semântico/adaptável). Usadas em seções que devem permanecer sempre
+     escuras (rodapé, CTA, blocos de código, sombra "dura"). */
+  --color-onyx: #2c2c2a;
+  --color-paper: #faf9f6;
+
   --font-heading: 'Archivo Black', 'Segoe UI', system-ui, sans-serif;
   --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
@@ -44,7 +50,7 @@
   --shadow-sm: 0 1px 2px rgba(44,44,42,.08), 0 1px 1px rgba(44,44,42,.05);
   --shadow-md: 0 8px 24px rgba(44,44,42,.10);
   --shadow-lg: 0 20px 48px rgba(44,44,42,.16);
-  --shadow-hard: 8px 8px 0 var(--color-ink);
+  --shadow-hard: 8px 8px 0 var(--color-onyx);
   --shadow-hard-primary: 8px 8px 0 var(--color-primary);
 
   --transition: 200ms cubic-bezier(.4,0,.2,1);
@@ -111,7 +117,7 @@ button{ font-family: inherit; }
 :focus-visible{ outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .skip-link{
   position: absolute; left: 8px; top: -60px; z-index: 10000;
-  background: var(--color-ink); color: #fff; padding: 10px 18px;
+  background: var(--color-onyx); color: #fff; padding: 10px 18px;
   border-radius: var(--radius-sm); transition: top var(--transition);
 }
 .skip-link:focus{ top: 8px; }
@@ -202,10 +208,10 @@ button{ font-family: inherit; }
   letter-spacing: .01em; border: 2px solid var(--color-ink); cursor: pointer; transition: all var(--transition);
 }
 .btn--primary{ background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
-.btn--primary:hover{ background: var(--color-ink); border-color: var(--color-ink); transform: translate(-2px,-2px); box-shadow: var(--shadow-hard-primary); }
+.btn--primary:hover{ background: var(--color-onyx); border-color: var(--color-onyx); color: #fff; transform: translate(-2px,-2px); box-shadow: var(--shadow-hard-primary); }
 .btn--outline{ border-color: var(--color-ink); color: var(--color-ink); background: transparent; }
-.btn--outline:hover{ background: var(--color-ink); color: #fff; }
-.btn--accent{ background: var(--color-ink); color: #fff; border-color: var(--color-ink); }
+.btn--outline:hover{ background: var(--color-onyx); border-color: var(--color-onyx); color: #fff; }
+.btn--accent{ background: var(--color-onyx); color: #fff; border-color: var(--color-onyx); }
 .btn--accent:hover{ background: var(--color-primary); border-color: var(--color-primary); transform: translate(-2px,-2px); box-shadow: var(--shadow-hard); }
 .btn--block{ width: 100%; }
 
@@ -280,19 +286,19 @@ a.cat-pill:hover{ background: var(--color-primary); color: #fff; }
   min-width: 42px; height: 42px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center;
   border-radius: var(--radius-pill); border: 1px solid var(--color-border); font-weight: 600; font-size: 14px;
 }
-.pagination .current, .nav-links .current{ background: var(--color-ink); color: #fff; border-color: var(--color-ink); }
+.pagination .current, .nav-links .current{ background: var(--color-onyx); color: #fff; border-color: var(--color-onyx); }
 .pagination a:hover, .nav-links a:hover{ border-color: var(--color-primary); color: var(--color-primary); }
 
 /* CTA newsletter/contato */
 .cta-band{
-  background: var(--color-ink);
+  background: var(--color-onyx);
   color: #fff; border-radius: var(--radius-lg); padding: 48px; display: flex; align-items: center;
   justify-content: space-between; gap: 24px; flex-wrap: wrap;
 }
 .cta-band h2{ color: #fff; font-size: clamp(22px,3vw,30px); text-transform: uppercase; }
 .cta-band p{ color: rgba(255,255,255,.72); margin: 8px 0 0; max-width: 48ch; }
 .cta-band .btn--primary{ background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
-.cta-band .btn--primary:hover{ background: #fff; border-color: #fff; color: var(--color-ink); box-shadow: var(--shadow-hard-primary); }
+.cta-band .btn--primary:hover{ background: #fff; border-color: #fff; color: var(--color-onyx); box-shadow: var(--shadow-hard-primary); }
 
 /* 8. Histórico (timeline + filtros) ----------------------------------------*/
 .archive-toolbar{
@@ -370,7 +376,7 @@ a.cat-pill:hover{ background: var(--color-primary); color: #fff; }
 .entry-content img{ border-radius: var(--radius-md); }
 .entry-content figcaption{ font-size: 13px; color: var(--color-ink-faint); text-align: center; margin-top: 10px; }
 .entry-content code{ background: var(--color-bg-alt); padding: .15em .4em; border-radius: 6px; font-size: .9em; }
-.entry-content pre{ background: var(--color-ink); color: #eef2f7; padding: 20px; border-radius: var(--radius-md); overflow: auto; }
+.entry-content pre{ background: var(--color-onyx); color: var(--color-paper); padding: 20px; border-radius: var(--radius-md); overflow: auto; }
 .entry-content pre code{ background: none; padding: 0; }
 .entry-content hr{ border: none; border-top: 1px solid var(--color-border); margin: 2.4em 0; }
 .entry-content table{ width: 100%; border-collapse: collapse; margin: 1.6em 0; }
@@ -414,7 +420,7 @@ a.cat-pill:hover{ background: var(--color-primary); color: #fff; }
 .comment-form p{ margin-bottom: 18px; }
 
 /* 11. Footer -------------------------------------------------------------*/
-.site-footer{ background: var(--color-ink); color: rgba(255,255,255,.72); margin-top: 60px; }
+.site-footer{ background: var(--color-onyx); color: rgba(255,255,255,.72); margin-top: 60px; }
 .site-footer a:hover{ color: #fff; }
 .footer-top{ padding: 64px 0 40px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
 .footer-brand img{ max-height: 34px; margin-bottom: 14px; }

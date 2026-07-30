@@ -24,8 +24,8 @@ function grupo_insights_setup() {
 	add_theme_support( 'automatic-feed-links' );
 	add_theme_support( 'html5', array( 'search-form', 'comment-form', 'comment-list', 'gallery', 'caption', 'style', 'script', 'navigation-widgets' ) );
 	add_theme_support( 'custom-logo', array(
-		'height'      => 60,
-		'width'       => 220,
+		'height'      => 183,
+		'width'       => 372,
 		'flex-height' => true,
 		'flex-width'  => true,
 	) );
@@ -127,6 +127,56 @@ function grupo_insights_dynamic_css() {
 	);
 }
 add_action( 'wp_head', 'grupo_insights_dynamic_css' );
+
+/**
+ * Define a logo oficial do Grupo End to End como logo do site automaticamente
+ * na ativação do tema, caso nenhuma logo já tenha sido definida no Customizer.
+ */
+function grupo_insights_set_default_logo() {
+	if ( get_theme_mod( 'custom_logo' ) ) {
+		return;
+	}
+
+	$logo_path = GRUPO_INSIGHTS_DIR . '/assets/images/logo.png';
+	if ( ! file_exists( $logo_path ) ) {
+		return;
+	}
+
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+
+	$upload_dir = wp_upload_dir();
+	if ( ! empty( $upload_dir['error'] ) ) {
+		return;
+	}
+
+	$filename = wp_unique_filename( $upload_dir['path'], 'grupo-end-to-end-logo.png' );
+	$new_path = trailingslashit( $upload_dir['path'] ) . $filename;
+
+	if ( ! copy( $logo_path, $new_path ) ) {
+		return;
+	}
+
+	$filetype   = wp_check_filetype( $filename, null );
+	$attachment = array(
+		'guid'           => trailingslashit( $upload_dir['url'] ) . $filename,
+		'post_mime_type' => $filetype['type'],
+		'post_title'     => 'Grupo End to End',
+		'post_content'   => '',
+		'post_status'    => 'inherit',
+	);
+
+	$attach_id = wp_insert_attachment( $attachment, $new_path );
+	if ( is_wp_error( $attach_id ) || ! $attach_id ) {
+		return;
+	}
+
+	$attach_data = wp_generate_attachment_metadata( $attach_id, $new_path );
+	wp_update_attachment_metadata( $attach_id, $attach_data );
+	set_theme_mod( 'custom_logo', $attach_id );
+}
+add_action( 'after_switch_theme', 'grupo_insights_set_default_logo' );
 
 /** Requires */
 require GRUPO_INSIGHTS_DIR . '/inc/template-tags.php';

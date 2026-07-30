@@ -35,7 +35,7 @@ grupo-insights/
 └── assets/
     ├── css/main.css            # Todo o design system (tokens, layout, dark mode, responsivo)
     ├── js/main.js               # Menu mobile, busca, dark mode, barra de progresso de leitura
-    └── images/logo-placeholder.svg
+    └── images/logo.png          # Logo oficial do Grupo End to End
 ```
 
 ## Como instalar
@@ -72,9 +72,11 @@ Rodapé"**. Adicione a página de Histórico, categorias e páginas
 institucionais que desejar.
 
 ### 4. Logo e identidade
-Em **Aparência > Personalizar > Identidade do site**, envie a logo (SVG
-temporário em `assets/images/logo-placeholder.svg` até a arte final ficar
-pronta) e o ícone do site (favicon).
+A logo oficial do Grupo End to End (`assets/images/logo.png`) já é
+configurada automaticamente como logo do site na primeira ativação do tema
+— nenhum passo manual é necessário. Para trocá-la ou ajustar, vá em
+**Aparência > Personalizar > Identidade do site** e envie uma nova imagem
+(além de definir o ícone do site/favicon, que não vem pré-configurado).
 
 ### 5. Cores da marca
 Em **Aparência > Personalizar > Cores da marca**, ajuste a **cor primária**

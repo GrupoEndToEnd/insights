@@ -1,0 +1,321 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Grupo Insights 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-30 19:51+0000\n"
+"PO-Revision-Date: 2026-07-30 19:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: grupo-insights\n"
+
+msgid "&larr; Anterior"
+msgstr ""
+
+msgid ""
+"Análises, bastidores e novidades sobre tecnologia, operações e as pessoas "
+"que fazem o Grupo End to End acontecer."
+msgstr ""
+
+msgid "Blog corporativo"
+msgstr ""
+
+msgid "Cor de contraste"
+msgstr ""
+
+msgid "Cor primária"
+msgstr ""
+
+msgid "Cores da marca"
+msgstr ""
+
+msgid "Deixe seu comentário"
+msgstr ""
+
+msgid "Editar"
+msgstr ""
+
+msgid "Falar com a gente"
+msgstr ""
+
+msgid "Hero da página inicial"
+msgstr ""
+
+msgid "Insights que movem o Grupo End to End"
+msgstr ""
+
+msgid "Link do botão de destaque"
+msgstr ""
+
+msgid "Menu Principal"
+msgstr ""
+
+msgid "Menu do Rodapé"
+msgstr ""
+
+msgid ""
+"O Grupo End to End conecta tecnologia, pessoas e processos para transformar "
+"operações de ponta a ponta."
+msgstr ""
+
+msgid "Próxima &rarr;"
+msgstr ""
+
+msgid "Redes sociais"
+msgstr ""
+
+msgid "Resultados para: %s"
+msgstr ""
+
+msgid "Rodapé"
+msgstr ""
+
+msgid "Rodapé - Coluna 1"
+msgstr ""
+
+msgid "Rodapé - Coluna 2"
+msgstr ""
+
+msgid "Rodapé - Coluna 3"
+msgstr ""
+
+msgid "Selo pequeno acima do título"
+msgstr ""
+
+msgid "Subtítulo"
+msgstr ""
+
+msgid "Texto do botão de destaque"
+msgstr ""
+
+msgid "Texto sobre a empresa"
+msgstr ""
+
+msgid "Título principal"
+msgstr ""
+
+msgid "URL do %s"
+msgstr ""
+
+msgid "URL do site institucional"
+msgstr ""
+
+msgid "Usada em botões, links, tags e destaques."
+msgstr ""
+
+msgid ""
+"Usada em detalhes, traços e sombras gráficas (recomendado: um tom escuro)."
+msgstr ""
+
+msgid "Paginação"
+msgstr ""
+
+msgid "Trilha"
+msgstr ""
+
+msgid "Abrir busca"
+msgstr ""
+
+msgid "Abrir menu"
+msgstr ""
+
+msgid "Alternar modo claro/escuro"
+msgstr ""
+
+msgid "Buscar por palavra-chave…"
+msgstr ""
+
+msgid "Buscar posts, temas, categorias…"
+msgstr ""
+
+msgid "Menu principal"
+msgstr ""
+
+msgid "Paginação do histórico"
+msgstr ""
+
+msgid "Selecionar idioma"
+msgstr ""
+
+msgid "Comentário"
+msgstr ""
+
+msgid "Compartilhar"
+msgstr ""
+
+msgid "Histórico"
+msgstr ""
+
+msgid "Insights"
+msgstr ""
+
+msgid "Início"
+msgstr ""
+
+msgid "Não encontramos resultados para \"%s\". Tente outros termos."
+msgstr ""
+
+msgid "Páginas:"
+msgstr ""
+
+msgid ""
+"Time de conteúdo do Grupo End to End, conectando tecnologia, pessoas e "
+"processos."
+msgstr ""
+
+msgid "Últimos posts"
+msgstr ""
+
+msgid "Ainda não há posts publicados por aqui. Volte em breve!"
+msgstr ""
+
+msgid "Anterior"
+msgstr ""
+
+msgid "Arquivo"
+msgstr ""
+
+msgid "Busca"
+msgstr ""
+
+msgid "Buscar"
+msgstr ""
+
+msgid "Buscar por"
+msgstr ""
+
+msgid "Categoria"
+msgstr ""
+
+msgid "Categorias"
+msgstr ""
+
+msgid "Continue lendo"
+msgstr ""
+
+msgid "Erro 404"
+msgstr ""
+
+msgid "Essa página saiu de rota"
+msgstr ""
+
+msgid "Explorar histórico"
+msgstr ""
+
+msgid "Feed RSS"
+msgstr ""
+
+msgid "Feito com o tema Grupo Insights."
+msgstr ""
+
+msgid "Filtrar"
+msgstr ""
+
+msgid "Grupo End to End"
+msgstr ""
+
+msgid "Histórico de posts"
+msgstr ""
+
+msgid "Ir para o conteúdo"
+msgstr ""
+
+msgid "Limpar filtros"
+msgstr ""
+
+msgid "Linha do tempo"
+msgstr ""
+
+msgid "Navegação"
+msgstr ""
+
+msgid "Nenhum post encontrado"
+msgstr ""
+
+msgid ""
+"Nosso time está pronto para entender o seu desafio e desenhar a melhor "
+"solução de ponta a ponta."
+msgstr ""
+
+msgid ""
+"O conteúdo que você procura não existe ou foi movido. Que tal voltar para os"
+" insights mais recentes?"
+msgstr ""
+
+msgid "Os comentários estão fechados para este post."
+msgstr ""
+
+msgid "Posts relacionados"
+msgstr ""
+
+msgid "Próxima"
+msgstr ""
+
+msgid "Próximo →"
+msgstr ""
+
+msgid "Quer conversar sobre o seu próximo projeto?"
+msgstr ""
+
+msgid "Recém-publicados"
+msgstr ""
+
+msgid "Seu comentário está aguardando moderação."
+msgstr ""
+
+msgid "Site institucional"
+msgstr ""
+
+msgid "Toda semana"
+msgstr ""
+
+msgid "Todas as categorias"
+msgstr ""
+
+msgid ""
+"Todo o acervo de artigos publicados pelo Grupo End to End, organizado por "
+"ano. Use os filtros para encontrar o conteúdo certo."
+msgstr ""
+
+msgid "Todos os direitos reservados."
+msgstr ""
+
+msgid "Ver todo o histórico"
+msgstr ""
+
+msgid "Ver últimos posts"
+msgstr ""
+
+msgid "Voltar para a home"
+msgstr ""
+
+msgid "artigos publicados"
+msgstr ""
+
+msgid "novo conteúdo"
+msgstr ""
+
+msgid "temas cobertos"
+msgstr ""
+
+msgid "← Anterior"
+msgstr ""
+
+msgid "%d post encontrado"
+msgid_plural "%d posts encontrados"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s comentário"
+msgid_plural "%s comentários"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d min de leitura"
+msgid_plural "%d min de leitura"
+msgstr[0] ""
+msgstr[1] ""

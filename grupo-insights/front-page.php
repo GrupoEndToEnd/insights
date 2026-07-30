@@ -27,9 +27,9 @@ if ( $latest->have_posts() && 1 === $paged ) {
 <section class="hero">
 	<div class="container hero__grid">
 		<div>
-			<span class="u-eyebrow"><?php echo esc_html( get_theme_mod( 'grupo_hero_eyebrow', __( 'Blog corporativo', 'grupo-insights' ) ) ); ?></span>
-			<h1><?php echo wp_kses_post( get_theme_mod( 'grupo_hero_title', __( 'Insights que movem o Grupo End to End', 'grupo-insights' ) ) ); ?></h1>
-			<p class="lede"><?php echo esc_html( get_theme_mod( 'grupo_hero_subtitle', __( 'Análises, bastidores e novidades sobre tecnologia, operações e as pessoas que fazem o Grupo End to End acontecer.', 'grupo-insights' ) ) ); ?></p>
+			<span class="u-eyebrow"><?php echo esc_html( grupo_insights_theme_mod( 'grupo_hero_eyebrow', __( 'Blog corporativo', 'grupo-insights' ) ) ); ?></span>
+			<h1><?php echo wp_kses_post( grupo_insights_theme_mod( 'grupo_hero_title', __( 'Insights que movem o Grupo End to End', 'grupo-insights' ) ) ); ?></h1>
+			<p class="lede"><?php echo esc_html( grupo_insights_theme_mod( 'grupo_hero_subtitle', __( 'Análises, bastidores e novidades sobre tecnologia, operações e as pessoas que fazem o Grupo End to End acontecer.', 'grupo-insights' ) ) ); ?></p>
 			<div class="hero__actions">
 				<a href="#latest-posts" class="btn btn--primary"><?php esc_html_e( 'Ver últimos posts', 'grupo-insights' ); ?></a>
 				<a href="<?php echo esc_url( home_url( '/historico/' ) ); ?>" class="btn btn--outline"><?php esc_html_e( 'Explorar histórico', 'grupo-insights' ); ?></a>
@@ -114,7 +114,7 @@ if ( $latest->have_posts() && 1 === $paged ) {
 				<p><?php esc_html_e( 'Nosso time está pronto para entender o seu desafio e desenhar a melhor solução de ponta a ponta.', 'grupo-insights' ); ?></p>
 			</div>
 			<a href="<?php echo esc_url( get_theme_mod( 'grupo_hero_cta_url', 'https://grupoendtoend.com.br/' ) ); ?>" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-				<?php echo esc_html( get_theme_mod( 'grupo_hero_cta_text', __( 'Falar com a gente', 'grupo-insights' ) ) ); ?>
+				<?php echo esc_html( grupo_insights_theme_mod( 'grupo_hero_cta_text', __( 'Falar com a gente', 'grupo-insights' ) ) ); ?>
 			</a>
 		</div>
 	</div>

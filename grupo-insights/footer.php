@@ -25,7 +25,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<?php else : ?>
 				<p class="site-title" style="color:#fff;font-size:20px;"><?php bloginfo( 'name' ); ?></p>
 			<?php endif; ?>
-			<p><?php echo esc_html( get_theme_mod( 'grupo_footer_about', __( 'O Grupo End to End conecta tecnologia, pessoas e processos para transformar operações de ponta a ponta.', 'grupo-insights' ) ) ); ?></p>
+			<p><?php echo esc_html( grupo_insights_theme_mod( 'grupo_footer_about', __( 'O Grupo End to End conecta tecnologia, pessoas e processos para transformar operações de ponta a ponta.', 'grupo-insights' ) ) ); ?></p>
 
 			<?php
 			$socials = array(

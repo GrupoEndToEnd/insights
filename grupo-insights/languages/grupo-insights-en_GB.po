@@ -1,0 +1,334 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Grupo Insights 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-30 19:51+0000\n"
+"PO-Revision-Date: 2026-07-30 19:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: grupo-insights\n"
+
+msgid "&larr; Anterior"
+msgstr "&larr; Previous"
+
+msgid ""
+"Análises, bastidores e novidades sobre tecnologia, operações e as pessoas "
+"que fazem o Grupo End to End acontecer."
+msgstr ""
+"Analysis, behind-the-scenes stories, and news about technology, operations, "
+"and the people who make Grupo End to End happen."
+
+msgid "Blog corporativo"
+msgstr "Corporate blog"
+
+msgid "Cor de contraste"
+msgstr "Contrast color"
+
+msgid "Cor primária"
+msgstr "Primary color"
+
+msgid "Cores da marca"
+msgstr "Brand colors"
+
+msgid "Deixe seu comentário"
+msgstr "Leave a comment"
+
+msgid "Editar"
+msgstr "Edit"
+
+msgid "Falar com a gente"
+msgstr "Talk to us"
+
+msgid "Hero da página inicial"
+msgstr "Homepage hero"
+
+msgid "Insights que movem o Grupo End to End"
+msgstr "Insights that move Grupo End to End"
+
+msgid "Link do botão de destaque"
+msgstr "Highlight button link"
+
+msgid "Menu Principal"
+msgstr "Primary Menu"
+
+msgid "Menu do Rodapé"
+msgstr "Footer Menu"
+
+msgid ""
+"O Grupo End to End conecta tecnologia, pessoas e processos para transformar "
+"operações de ponta a ponta."
+msgstr ""
+"Grupo End to End connects technology, people, and processes to transform "
+"operations end to end."
+
+msgid "Próxima &rarr;"
+msgstr "Next &rarr;"
+
+msgid "Redes sociais"
+msgstr "Social media"
+
+msgid "Resultados para: %s"
+msgstr "Results for: %s"
+
+msgid "Rodapé"
+msgstr "Footer"
+
+msgid "Rodapé - Coluna 1"
+msgstr "Footer - Column 1"
+
+msgid "Rodapé - Coluna 2"
+msgstr "Footer - Column 2"
+
+msgid "Rodapé - Coluna 3"
+msgstr "Footer - Column 3"
+
+msgid "Selo pequeno acima do título"
+msgstr "Small badge above the title"
+
+msgid "Subtítulo"
+msgstr "Subtitle"
+
+msgid "Texto do botão de destaque"
+msgstr "Highlight button text"
+
+msgid "Texto sobre a empresa"
+msgstr "Text about the company"
+
+msgid "Título principal"
+msgstr "Main title"
+
+msgid "URL do %s"
+msgstr "URL for %s"
+
+msgid "URL do site institucional"
+msgstr "Corporate website URL"
+
+msgid "Usada em botões, links, tags e destaques."
+msgstr "Used in buttons, links, tags, and highlights."
+
+msgid ""
+"Usada em detalhes, traços e sombras gráficas (recomendado: um tom escuro)."
+msgstr ""
+"Used in details, strokes, and graphic shadows (a dark shade is recommended)."
+
+msgid "Paginação"
+msgstr "Pagination"
+
+msgid "Trilha"
+msgstr "Breadcrumb"
+
+msgid "Abrir busca"
+msgstr "Open search"
+
+msgid "Abrir menu"
+msgstr "Open menu"
+
+msgid "Alternar modo claro/escuro"
+msgstr "Toggle light/dark mode"
+
+msgid "Buscar por palavra-chave…"
+msgstr "Search by keyword…"
+
+msgid "Buscar posts, temas, categorias…"
+msgstr "Search posts, topics, categories…"
+
+msgid "Menu principal"
+msgstr "Main menu"
+
+msgid "Paginação do histórico"
+msgstr "Archive pagination"
+
+msgid "Selecionar idioma"
+msgstr "Select language"
+
+msgid "Comentário"
+msgstr "Comment"
+
+msgid "Compartilhar"
+msgstr "Share"
+
+msgid "Histórico"
+msgstr "History"
+
+msgid "Insights"
+msgstr "Insights"
+
+msgid "Início"
+msgstr "Home"
+
+msgid "Não encontramos resultados para \"%s\". Tente outros termos."
+msgstr "We couldn’t find any results for \"%s\". Try different terms."
+
+msgid "Páginas:"
+msgstr "Pages:"
+
+msgid ""
+"Time de conteúdo do Grupo End to End, conectando tecnologia, pessoas e "
+"processos."
+msgstr ""
+"Grupo End to End content team, connecting technology, people, and processes."
+
+msgid "Últimos posts"
+msgstr "Latest posts"
+
+msgid "Ainda não há posts publicados por aqui. Volte em breve!"
+msgstr "There are no posts published here yet. Check back soon!"
+
+msgid "Anterior"
+msgstr "Previous"
+
+msgid "Arquivo"
+msgstr "Archive"
+
+msgid "Busca"
+msgstr "Search"
+
+msgid "Buscar"
+msgstr "Search"
+
+msgid "Buscar por"
+msgstr "Search for"
+
+msgid "Categoria"
+msgstr "Category"
+
+msgid "Categorias"
+msgstr "Categories"
+
+msgid "Continue lendo"
+msgstr "Keep reading"
+
+msgid "Erro 404"
+msgstr "Error 404"
+
+msgid "Essa página saiu de rota"
+msgstr "This page took a wrong turn"
+
+msgid "Explorar histórico"
+msgstr "Explore history"
+
+msgid "Feed RSS"
+msgstr "RSS feed"
+
+msgid "Feito com o tema Grupo Insights."
+msgstr "Made with the Grupo Insights theme."
+
+msgid "Filtrar"
+msgstr "Filter"
+
+msgid "Grupo End to End"
+msgstr "Grupo End to End"
+
+msgid "Histórico de posts"
+msgstr "Post history"
+
+msgid "Ir para o conteúdo"
+msgstr "Skip to content"
+
+msgid "Limpar filtros"
+msgstr "Clear filters"
+
+msgid "Linha do tempo"
+msgstr "Timeline"
+
+msgid "Navegação"
+msgstr "Navigation"
+
+msgid "Nenhum post encontrado"
+msgstr "No posts found"
+
+msgid ""
+"Nosso time está pronto para entender o seu desafio e desenhar a melhor "
+"solução de ponta a ponta."
+msgstr ""
+"Our team is ready to understand your challenge and design the best end-to-"
+"end solution."
+
+msgid ""
+"O conteúdo que você procura não existe ou foi movido. Que tal voltar para os"
+" insights mais recentes?"
+msgstr ""
+"The content you are looking for does not exist or has been moved. How about "
+"heading back to the latest insights?"
+
+msgid "Os comentários estão fechados para este post."
+msgstr "Comments are closed for this post."
+
+msgid "Posts relacionados"
+msgstr "Related posts"
+
+msgid "Próxima"
+msgstr "Next"
+
+msgid "Próximo →"
+msgstr "Next →"
+
+msgid "Quer conversar sobre o seu próximo projeto?"
+msgstr "Want to talk about your next project?"
+
+msgid "Recém-publicados"
+msgstr "Freshly published"
+
+msgid "Seu comentário está aguardando moderação."
+msgstr "Your comment is awaiting moderation."
+
+msgid "Site institucional"
+msgstr "Corporate website"
+
+msgid "Toda semana"
+msgstr "Every week"
+
+msgid "Todas as categorias"
+msgstr "All categories"
+
+msgid ""
+"Todo o acervo de artigos publicados pelo Grupo End to End, organizado por "
+"ano. Use os filtros para encontrar o conteúdo certo."
+msgstr ""
+"The full archive of articles published by Grupo End to End, organized by "
+"year. Use the filters to find the right content."
+
+msgid "Todos os direitos reservados."
+msgstr "All rights reserved."
+
+msgid "Ver todo o histórico"
+msgstr "View full history"
+
+msgid "Ver últimos posts"
+msgstr "View latest posts"
+
+msgid "Voltar para a home"
+msgstr "Back to home"
+
+msgid "artigos publicados"
+msgstr "articles published"
+
+msgid "novo conteúdo"
+msgstr "new content"
+
+msgid "temas cobertos"
+msgstr "topics covered"
+
+msgid "← Anterior"
+msgstr "← Previous"
+
+msgid "%d post encontrado"
+msgid_plural "%d posts encontrados"
+msgstr[0] "%d post found"
+msgstr[1] "%d posts found"
+
+msgid "%s comentário"
+msgid_plural "%s comentários"
+msgstr[0] "%s comment"
+msgstr[1] "%s comments"
+
+msgid "%d min de leitura"
+msgid_plural "%d min de leitura"
+msgstr[0] "%d min read"
+msgstr[1] "%d min read"

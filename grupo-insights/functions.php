@@ -182,6 +182,7 @@ add_action( 'after_switch_theme', 'grupo_insights_set_default_logo' );
 require GRUPO_INSIGHTS_DIR . '/inc/template-tags.php';
 require GRUPO_INSIGHTS_DIR . '/inc/template-functions.php';
 require GRUPO_INSIGHTS_DIR . '/inc/customizer.php';
+require GRUPO_INSIGHTS_DIR . '/inc/polylang.php';
 
 /**
  * Resumo (excerpt) customizado.

@@ -28,10 +28,14 @@ grupo-insights/
 ├── inc/
 │   ├── customizer.php         # Opções no Personalizador (cores, hero, redes sociais, rodapé)
 │   ├── template-tags.php      # Helpers: tempo de leitura, meta, share, relacionados, paginação
-│   └── template-functions.php # Breadcrumb, callback de comentários, ajustes do core
+│   ├── template-functions.php # Breadcrumb, callback de comentários, ajustes do core
+│   └── polylang.php           # Textos do Customizer traduzíveis por idioma (Polylang)
 ├── template-parts/
 │   ├── card.php                # Card de post reutilizado nos grids
 │   └── content-none.php        # Estado vazio (sem posts / sem resultado de busca)
+├── languages/
+│   ├── grupo-insights.pot         # Modelo com todas as strings traduzíveis do tema
+│   └── grupo-insights-en_US.mo    # Tradução em inglês já compilada (+ en_GB)
 └── assets/
     ├── css/main.css            # Todo o design system (tokens, layout, dark mode, responsivo)
     ├── js/main.js               # Menu mobile, busca, dark mode, barra de progresso de leitura
@@ -98,6 +102,28 @@ configurados, um seletor de idiomas aparece automaticamente no cabeçalho, ao
 lado da busca — nenhuma configuração extra é necessária no tema. Sem o
 Polylang ativo (ou com um único idioma), o seletor simplesmente não é
 exibido.
+
+O tema tem três tipos de conteúdo, cada um traduzido de um jeito diferente:
+
+1. **Posts, páginas, categorias e menus** — já são multilíngues nativamente
+   pelo Polylang (cada post/página tem sua tradução vinculada, e cada menu é
+   atribuído a um idioma em Aparência > Menus). Nada a fazer no tema.
+2. **Textos fixos da interface** ("Ver últimos posts", "Compartilhar",
+   "Categorias", mensagens de busca vazia, etc.) — já vêm traduzidos para
+   inglês (`en_US`/`en_GB`) nos arquivos `languages/grupo-insights-en_US.mo`
+   e `grupo-insights-en_GB.mo`. O WordPress troca esses textos sozinho
+   conforme o idioma que o Polylang está servindo — não é preciso configurar
+   nada. Para adicionar outro idioma ou revisar as traduções, edite o
+   `languages/grupo-insights.pot` (lista de todas as strings) com o Poedit
+   (ou similar) e gere o `.po`/`.mo` do novo idioma nessa mesma pasta,
+   seguindo o padrão de nome `grupo-insights-{locale}.mo` (ex.:
+   `grupo-insights-es_ES.mo` para espanhol).
+3. **Textos editáveis pelo Customizer** (título e subtítulo do hero, texto do
+   botão "Falar com a gente", texto sobre a empresa no rodapé) — como são
+   digitados pelo próprio administrador, não têm tradução pronta. Eles ficam
+   disponíveis em **Idiomas > Tradução de strings** (grupo "Grupo Insights"),
+   onde basta preencher o texto em cada idioma ativo. Sem preencher, o texto
+   original (o que estiver no Customizer) é exibido em todos os idiomas.
 
 ## Recursos de UI/UX incluídos
 

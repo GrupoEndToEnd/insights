@@ -92,10 +92,18 @@ selo, título, subtítulo e o botão de destaque (texto/link) sem tocar em códi
 Em **Aparência > Personalizar > Redes sociais** e **Rodapé**, informe as URLs
 das redes sociais da empresa e o texto institucional exibido no rodapé.
 
+### 8. Site multilíngue (Polylang)
+Se o plugin **Polylang** estiver instalado e ativo com 2 ou mais idiomas
+configurados, um seletor de idiomas aparece automaticamente no cabeçalho, ao
+lado da busca — nenhuma configuração extra é necessária no tema. Sem o
+Polylang ativo (ou com um único idioma), o seletor simplesmente não é
+exibido.
+
 ## Recursos de UI/UX incluídos
 
 - **Modo claro/escuro** automático (respeita o sistema operacional) com botão
   de alternância manual e persistência via `localStorage`.
+- **Seletor de idiomas** no cabeçalho quando o Polylang está ativo.
 - **Barra de progresso de leitura** no topo do post único.
 - **Compartilhamento social** (LinkedIn, WhatsApp, X, e-mail) na lateral do post.
 - **Posts relacionados** por categoria ao final de cada post.

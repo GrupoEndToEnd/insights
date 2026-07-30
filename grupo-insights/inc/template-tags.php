@@ -152,3 +152,61 @@ function grupo_insights_pagination( $query = null ) {
 		echo '<nav class="pagination" aria-label="' . esc_attr__( 'Paginação', 'grupo-insights' ) . '">' . wp_kses_post( $links ) . '</nav>';
 	}
 }
+
+/**
+ * Seletor de idiomas para sites multilíngues com o plugin Polylang.
+ * Não faz nada se o Polylang não estiver instalado/ativo ou só houver 1 idioma.
+ */
+function grupo_insights_language_switcher() {
+	if ( ! function_exists( 'pll_the_languages' ) ) {
+		return;
+	}
+
+	$languages = pll_the_languages(
+		array(
+			'raw'           => 1,
+			'hide_if_empty' => 0,
+		)
+	);
+
+	if ( ! is_array( $languages ) || count( $languages ) < 2 ) {
+		return;
+	}
+
+	$current_language = null;
+	foreach ( $languages as $language ) {
+		if ( ! empty( $language['current_lang'] ) ) {
+			$current_language = $language;
+			break;
+		}
+	}
+	?>
+	<div class="lang-switcher">
+		<button
+			type="button"
+			class="lang-switcher__toggle"
+			aria-expanded="false"
+			aria-controls="lang-switcher-menu"
+			aria-label="<?php esc_attr_e( 'Selecionar idioma', 'grupo-insights' ); ?>"
+		>
+			<span><?php echo esc_html( $current_language ? strtoupper( $current_language['slug'] ) : '' ); ?></span>
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+		</button>
+		<ul class="lang-switcher__menu" id="lang-switcher-menu">
+			<?php foreach ( $languages as $language ) : ?>
+				<li>
+					<a
+						href="<?php echo esc_url( $language['url'] ); ?>"
+						hreflang="<?php echo esc_attr( $language['locale'] ); ?>"
+						lang="<?php echo esc_attr( $language['locale'] ); ?>"
+						class="<?php echo ! empty( $language['current_lang'] ) ? 'is-current' : ''; ?>"
+					>
+						<strong><?php echo esc_html( strtoupper( $language['slug'] ) ); ?></strong>
+						<span><?php echo esc_html( $language['name'] ); ?></span>
+					</a>
+				</li>
+			<?php endforeach; ?>
+		</ul>
+	</div>
+	<?php
+}

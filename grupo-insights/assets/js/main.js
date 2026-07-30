@@ -8,6 +8,7 @@
 	document.addEventListener( 'DOMContentLoaded', function () {
 		initMobileMenu();
 		initSearchPanel();
+		initLangSwitcher();
 		initThemeToggle();
 		initReadingProgress();
 	} );
@@ -56,6 +57,37 @@
 			if ( 'Escape' === event.key ) {
 				panel.classList.remove( 'is-open' );
 				toggle.setAttribute( 'aria-expanded', 'false' );
+			}
+		} );
+	}
+
+	function initLangSwitcher() {
+		var wrapper = document.querySelector( '.lang-switcher' );
+		var toggle = wrapper && wrapper.querySelector( '.lang-switcher__toggle' );
+		if ( ! wrapper || ! toggle ) {
+			return;
+		}
+
+		var close = function () {
+			wrapper.classList.remove( 'is-open' );
+			toggle.setAttribute( 'aria-expanded', 'false' );
+		};
+
+		toggle.addEventListener( 'click', function ( event ) {
+			event.stopPropagation();
+			var isOpen = wrapper.classList.toggle( 'is-open' );
+			toggle.setAttribute( 'aria-expanded', isOpen ? 'true' : 'false' );
+		} );
+
+		document.addEventListener( 'click', function ( event ) {
+			if ( ! wrapper.contains( event.target ) ) {
+				close();
+			}
+		} );
+
+		document.addEventListener( 'keydown', function ( event ) {
+			if ( 'Escape' === event.key ) {
+				close();
 			}
 		} );
 	}

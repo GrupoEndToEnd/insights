@@ -13,7 +13,7 @@ while ( have_posts() ) :
 
 	<article <?php post_class(); ?>>
 		<header class="post-hero">
-			<div class="container container--narrow">
+			<div class="container">
 				<?php grupo_insights_breadcrumb(); ?>
 				<?php grupo_insights_primary_cat_pill(); ?>
 				<h1><?php the_title(); ?></h1>

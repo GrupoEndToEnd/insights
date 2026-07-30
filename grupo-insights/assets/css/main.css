@@ -357,7 +357,7 @@ a.cat-pill:hover{ background: var(--color-primary); color: #fff; }
 .post-hero__figure{ margin: 36px 0 0; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); }
 .post-hero__figure img{ width: 100%; max-height: 560px; object-fit: cover; }
 
-.post-layout{ display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 40px; padding-top: 48px; }
+.post-layout{ display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 40px; padding-top: 48px; max-width: 824px; margin: 0 auto; }
 .share-rail{ position: sticky; top: calc(var(--header-h) + 24px); display: flex; flex-direction: column; gap: 10px; height: fit-content; }
 .share-rail span{ font-size: 11px; text-align: center; color: var(--color-ink-faint); text-transform: uppercase; letter-spacing: .06em; }
 

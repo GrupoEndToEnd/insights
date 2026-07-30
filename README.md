@@ -1,0 +1,123 @@
+# Grupo Insights — Tema WordPress
+
+Tema WordPress institucional para a área de **Insights/Blog** do Grupo End to
+End (https://grupoendtoend.com.br/). Layout editorial, responsivo, com modo
+claro/escuro, página inicial com os últimos posts, página de **histórico**
+completo (linha do tempo com filtros) e página de **post único** otimizada
+para leitura.
+
+O tema completo está na pasta [`grupo-insights/`](./grupo-insights).
+
+## Estrutura do tema
+
+```
+grupo-insights/
+├── style.css                 # Cabeçalho obrigatório do tema (nome, versão, licença)
+├── functions.php              # Setup, menus, imagens, scripts/estilos
+├── screenshot.png             # Preview exibido em Aparência > Temas
+├── readme.txt                 # Readme padrão de tema WordPress
+├── header.php / footer.php    # Estrutura global (header sticky, footer com widgets)
+├── searchform.php             # Formulário de busca customizado
+├── front-page.php             # Página inicial: hero + destaque + últimos posts
+├── index.php                  # Fallback de listagem (ex: página de posts separada)
+├── page.php                   # Template padrão para páginas comuns
+├── page-historico.php         # Template "Histórico de Posts" (linha do tempo + filtros)
+├── single.php / comments.php  # Post completo + comentários
+├── archive.php / category.php # Arquivos genéricos e de categoria
+├── search.php / 404.php       # Busca e página não encontrada
+├── inc/
+│   ├── customizer.php         # Opções no Personalizador (cores, hero, redes sociais, rodapé)
+│   ├── template-tags.php      # Helpers: tempo de leitura, meta, share, relacionados, paginação
+│   └── template-functions.php # Breadcrumb, callback de comentários, ajustes do core
+├── template-parts/
+│   ├── card.php                # Card de post reutilizado nos grids
+│   └── content-none.php        # Estado vazio (sem posts / sem resultado de busca)
+└── assets/
+    ├── css/main.css            # Todo o design system (tokens, layout, dark mode, responsivo)
+    ├── js/main.js               # Menu mobile, busca, dark mode, barra de progresso de leitura
+    └── images/logo-placeholder.svg
+```
+
+## Como instalar
+
+1. Compacte a pasta `grupo-insights` (o conteúdo dela, não uma pasta extra
+   por cima) em um arquivo `grupo-insights.zip`.
+2. No wp-admin: **Aparência > Temas > Adicionar novo > Enviar tema**, envie o
+   `.zip` e clique em **Ativar**.
+3. Alternativamente, via SFTP/SSH: copie a pasta `grupo-insights` para
+   `wp-content/themes/` e ative em Aparência > Temas.
+
+Requisitos: WordPress 6.0+ e PHP 7.4+.
+
+## Configuração inicial (passo a passo)
+
+### 1. Página inicial (últimos posts)
+O template `front-page.php` já cobre a home automaticamente — funciona tanto
+se em **Configurações > Leitura** você escolher "Seus últimos posts" quanto
+"Uma página estática". Não é necessário nenhum passo extra para a home
+mostrar os últimos posts.
+
+### 2. Página de Histórico
+1. Crie uma nova página em **Páginas > Adicionar nova**, com o título
+   "Histórico" (ou o que preferir).
+2. No painel lateral **Atributos da página**, em **Modelo**, selecione
+   **"Histórico de Posts"**.
+3. Publique a página. Ela já exibirá todos os posts organizados por ano,
+   com busca e filtro por categoria (`/historico/?categoria=slug&busca=termo`).
+
+### 3. Menus
+Em **Aparência > Menus**, crie um menu e associe-o à posição **"Menu
+Principal"** (cabeçalho) e, opcionalmente, outro à posição **"Menu do
+Rodapé"**. Adicione a página de Histórico, categorias e páginas
+institucionais que desejar.
+
+### 4. Logo e identidade
+Em **Aparência > Personalizar > Identidade do site**, envie a logo (SVG
+temporário em `assets/images/logo-placeholder.svg` até a arte final ficar
+pronta) e o ícone do site (favicon).
+
+### 5. Cores da marca
+Em **Aparência > Personalizar > Cores da marca**, ajuste a **cor primária**
+e a **cor de destaque (accent)**. Todo o tema usa CSS custom properties, então
+a mudança se reflete em botões, tags, links e no gradiente do rodapé
+automaticamente — não é necessário editar CSS.
+
+### 6. Hero da página inicial
+Em **Aparência > Personalizar > Hero da página inicial** é possível editar o
+selo, título, subtítulo e o botão de destaque (texto/link) sem tocar em código.
+
+### 7. Redes sociais e rodapé
+Em **Aparência > Personalizar > Redes sociais** e **Rodapé**, informe as URLs
+das redes sociais da empresa e o texto institucional exibido no rodapé.
+
+## Recursos de UI/UX incluídos
+
+- **Modo claro/escuro** automático (respeita o sistema operacional) com botão
+  de alternância manual e persistência via `localStorage`.
+- **Barra de progresso de leitura** no topo do post único.
+- **Compartilhamento social** (LinkedIn, WhatsApp, X, e-mail) na lateral do post.
+- **Posts relacionados** por categoria ao final de cada post.
+- **Navegação entre posts** (anterior/próximo) com preview do título.
+- **Busca** em painel flutuante no cabeçalho.
+- **Linha do tempo** por ano na página de Histórico, com filtro por
+  categoria e busca — sem necessidade de plugins.
+- Totalmente responsivo (menu mobile, grids adaptáveis, timeline colapsada).
+
+## Imagens recomendadas
+
+- Logo: SVG ou PNG transparente, ~220×60px.
+- Imagem destacada dos posts: mínimo 1400×900px (paisagem, 16:9 ou 4:3).
+- O tema recorta automaticamente para os tamanhos `grupo-card` (800×500),
+  `grupo-featured` (1400×900) e `grupo-thumb-sm` (240×180).
+
+## Plugins
+
+Nenhum plugin é obrigatório — o tema usa apenas APIs nativas do WordPress
+(menus, widgets, Personalizador, comentários). Plugins de SEO (Yoast, Rank
+Math) e de cache são opcionais e compatíveis normalmente.
+
+## Licença
+
+Distribuído sob GPLv2 (ou posterior), como o próprio WordPress. As fontes
+Inter e Space Grotesk são carregadas via Google Fonts sob SIL Open Font
+License.

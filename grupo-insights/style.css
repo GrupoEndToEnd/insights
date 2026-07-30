@@ -1,0 +1,22 @@
+/*
+Theme Name: Grupo Insights
+Theme URI: https://grupoendtoend.com.br/
+Author: Grupo End to End
+Author URI: https://grupoendtoend.com.br/
+Description: Tema de blog/insights institucional para o Grupo End to End. Layout editorial, responsivo, com modo escuro, página de histórico com filtros e página de post otimizada para leitura.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: grupo-insights
+Tags: blog, news, custom-menu, custom-logo, featured-images, translation-ready, threaded-comments, theme-options
+
+Grupo Insights is a proprietary theme built for Grupo End to End, based on
+standard WordPress APIs, distributed under the GPL like WordPress itself.
+*/
+
+/* This file intentionally only carries the required theme header.
+   All visual styles live in assets/css/main.css and are enqueued via
+   functions.php so they can be cached/versioned independently. */

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="220" height="60" viewBox="0 0 220 60">
 	<title>Grupo End to End - logo placeholder</title>
-	<circle cx="24" cy="30" r="18" fill="#0E7C86"/>
-	<circle cx="24" cy="30" r="7" fill="#FF6B4A"/>
-	<text x="52" y="27" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#0A1930">GRUPO</text>
-	<text x="52" y="46" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#0E7C86">END TO END</text>
+	<circle cx="24" cy="30" r="18" fill="#2C2C2A"/>
+	<circle cx="24" cy="30" r="7" fill="#FF4500"/>
+	<text x="52" y="27" font-family="'Archivo Black', 'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="#2C2C2A">GRUPO</text>
+	<text x="52" y="46" font-family="'Archivo Black', 'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="#FF4500">END TO END</text>
 </svg>

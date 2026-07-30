@@ -89,7 +89,7 @@ add_action( 'widgets_init', 'grupo_insights_widgets_init' );
  * Scripts e estilos.
  */
 function grupo_insights_scripts() {
-	wp_enqueue_style( 'grupo-insights-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap', array(), null );
+	wp_enqueue_style( 'grupo-insights-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Archivo+Black&display=swap', array(), null );
 
 	wp_enqueue_style( 'grupo-insights-style', get_stylesheet_uri(), array(), GRUPO_INSIGHTS_VERSION );
 	wp_enqueue_style( 'grupo-insights-main', GRUPO_INSIGHTS_URI . '/assets/css/main.css', array(), GRUPO_INSIGHTS_VERSION );
@@ -113,10 +113,10 @@ add_action( 'wp_enqueue_scripts', 'grupo_insights_scripts' );
  * Cor primária customizável aplicada como CSS var inline.
  */
 function grupo_insights_dynamic_css() {
-	$primary = get_theme_mod( 'grupo_primary_color', '#0e7c86' );
-	$accent  = get_theme_mod( 'grupo_accent_color', '#ff6b4a' );
+	$primary = get_theme_mod( 'grupo_primary_color', '#ff4500' );
+	$accent  = get_theme_mod( 'grupo_accent_color', '#2c2c2a' );
 
-	if ( '#0e7c86' === $primary && '#ff6b4a' === $accent ) {
+	if ( '#ff4500' === $primary && '#2c2c2a' === $accent ) {
 		return;
 	}
 

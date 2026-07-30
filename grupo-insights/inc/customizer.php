@@ -23,7 +23,7 @@ function grupo_insights_customize_register( $wp_customize ) {
 	$wp_customize->add_setting(
 		'grupo_primary_color',
 		array(
-			'default'           => '#0e7c86',
+			'default'           => '#ff4500',
 			'sanitize_callback' => 'sanitize_hex_color',
 			'transport'         => 'refresh',
 		)
@@ -33,8 +33,9 @@ function grupo_insights_customize_register( $wp_customize ) {
 			$wp_customize,
 			'grupo_primary_color',
 			array(
-				'label'   => __( 'Cor primária', 'grupo-insights' ),
-				'section' => 'grupo_colors',
+				'label'       => __( 'Cor primária', 'grupo-insights' ),
+				'description' => __( 'Usada em botões, links, tags e destaques.', 'grupo-insights' ),
+				'section'     => 'grupo_colors',
 			)
 		)
 	);
@@ -42,7 +43,7 @@ function grupo_insights_customize_register( $wp_customize ) {
 	$wp_customize->add_setting(
 		'grupo_accent_color',
 		array(
-			'default'           => '#ff6b4a',
+			'default'           => '#2c2c2a',
 			'sanitize_callback' => 'sanitize_hex_color',
 			'transport'         => 'refresh',
 		)
@@ -52,8 +53,9 @@ function grupo_insights_customize_register( $wp_customize ) {
 			$wp_customize,
 			'grupo_accent_color',
 			array(
-				'label'   => __( 'Cor de destaque (accent)', 'grupo-insights' ),
-				'section' => 'grupo_colors',
+				'label'       => __( 'Cor de contraste', 'grupo-insights' ),
+				'description' => __( 'Usada em detalhes, traços e sombras gráficas (recomendado: um tom escuro).', 'grupo-insights' ),
+				'section'     => 'grupo_colors',
 			)
 		)
 	);
